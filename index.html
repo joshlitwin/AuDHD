@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AuDHD, sex and long&#8209;term relationships — A starter guide for both partners</title>
+<meta name="description" content="A plain-language, evidence-labelled starter guide on sex and intimacy for couples where one partner is autistic and ADHD (AuDHD), with Ontario resources.">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root {
+    --bg: #faf7f2;
+    --surface: #ffffff;
+    --ink: #1e2124;
+    --muted: #555b61;
+    --line: #e3ddd3;
+    --accent: #0d5c57;
+    --accent-soft: #e3f0ee;
+    --link: #0b5f8a;
+    --callout: #fff6e5;
+    --callout-line: #e2b35a;
+    --research-bg: #e4f2e7; --research-fg: #1d5e2f;
+    --clinical-bg: #e0f0f0; --clinical-fg: #0e5754;
+    --lived-bg: #efe7f6;   --lived-fg: #5b3283;
+    --inference-bg: #fdecdf; --inference-fg: #8a3d0c;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16181a;
+      --surface: #1e2124;
+      --ink: #ece8e1;
+      --muted: #b3ada4;
+      --line: #34383c;
+      --accent: #6fc7bd;
+      --accent-soft: #1c302e;
+      --link: #8cc8ef;
+      --callout: #2b2618;
+      --callout-line: #b48a3c;
+      --research-bg: #1d3323; --research-fg: #9fdcae;
+      --clinical-bg: #173230; --clinical-fg: #93d8d2;
+      --lived-bg: #2c2238;   --lived-fg: #d2b8ee;
+      --inference-bg: #3a2717; --inference-fg: #f5bf95;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 1.0625rem/1.7 var(--sans);
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--link); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+
+  .skip {
+    position: absolute; left: 1rem; top: -4rem;
+    background: var(--ink); color: var(--bg); padding: 0.6rem 1rem; border-radius: 6px; z-index: 10;
+  }
+  .skip:focus { top: 1rem; }
+
+  header.hero {
+    border-bottom: 1px solid var(--line);
+    background: linear-gradient(180deg, var(--accent-soft), var(--bg));
+  }
+  .hero-inner { max-width: 72rem; margin: 0 auto; padding: 3.5rem 1.25rem 2.5rem; }
+  .eyebrow {
+    font: 600 0.8rem/1.2 var(--sans); letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--accent); margin: 0 0 0.9rem;
+  }
+  h1 {
+    font: 600 clamp(2rem, 5vw, 3.1rem)/1.12 var(--serif);
+    margin: 0 0 0.6rem; max-width: 22ch; letter-spacing: -0.01em;
+  }
+  .subtitle { font: 400 1.25rem/1.4 var(--serif); color: var(--muted); margin: 0 0 1.6rem; }
+  .jump { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 0; list-style: none; }
+  .jump a {
+    display: inline-block; padding: 0.45rem 0.9rem; border-radius: 999px;
+    background: var(--surface); border: 1px solid var(--line); color: var(--ink);
+    text-decoration: none; font-weight: 600; font-size: 0.95rem;
+  }
+  .jump a:hover { border-color: var(--accent); color: var(--accent); }
+  .meta { color: var(--muted); font-size: 0.9rem; margin-top: 1.4rem; }
+
+  .layout {
+    max-width: 72rem; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+    display: grid; grid-template-columns: minmax(0, 1fr); gap: 3rem;
+  }
+  @media (min-width: 1080px) {
+    .layout { grid-template-columns: 15rem minmax(0, 46rem); justify-content: center; }
+  }
+
+  nav.toc { font-size: 0.92rem; line-height: 1.45; }
+  nav.toc details { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 0.8rem 1rem; }
+  nav.toc summary { font-weight: 700; cursor: pointer; }
+  nav.toc ol { list-style: none; padding-left: 0; margin: 0.6rem 0 0; }
+  nav.toc ol ol { padding-left: 0.9rem; margin: 0.25rem 0 0.5rem; border-left: 2px solid var(--line); }
+  nav.toc li { margin: 0.3rem 0; }
+  nav.toc a { color: var(--ink); text-decoration: none; }
+  nav.toc a:hover { color: var(--accent); text-decoration: underline; }
+  nav.toc > details > ol > li > a { font-weight: 600; }
+  @media (min-width: 1080px) {
+    nav.toc { position: sticky; top: 1.5rem; align-self: start; max-height: calc(100vh - 3rem); overflow: auto; }
+    nav.toc details { background: transparent; border: 0; padding: 0; }
+  }
+
+  main { min-width: 0; }
+  main p, main li { max-width: 68ch; }
+  h2 {
+    font: 600 1.85rem/1.2 var(--serif); margin: 3.2rem 0 1rem; padding-top: 1rem;
+    border-top: 3px solid var(--accent); color: var(--ink); scroll-margin-top: 1rem;
+  }
+  h2[id^="part-"] {
+    border-top: 0; padding: 1rem 1.2rem; border-radius: 10px;
+    background: var(--accent); color: var(--bg); font-size: 1.6rem;
+  }
+  h3 { font: 600 1.45rem/1.25 var(--serif); margin: 2.4rem 0 0.75rem; scroll-margin-top: 1rem; }
+  h4 { font: 700 1.05rem/1.35 var(--sans); margin: 1.8rem 0 0.4rem; color: var(--accent); }
+  p { margin: 0 0 1rem; }
+
+  .lead { font: 400 1.25rem/1.55 var(--serif); }
+  .howto, .callout {
+    background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+    border-radius: 8px; padding: 1rem 1.2rem; max-width: none;
+  }
+  .callout { background: var(--callout); border-left-color: var(--callout-line); }
+
+  ol.steps { counter-reset: step; list-style: none; padding: 0; margin: 1.2rem 0 1.6rem; }
+  ol.steps > li {
+    counter-increment: step; position: relative; background: var(--surface);
+    border: 1px solid var(--line); border-radius: 10px; padding: 0.9rem 1rem 0.9rem 3.4rem; margin: 0 0 0.7rem;
+  }
+  ol.steps > li::before {
+    content: counter(step); position: absolute; left: 1rem; top: 0.9rem;
+    width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--accent); color: var(--bg);
+    font: 700 0.95rem/1.7rem var(--sans); text-align: center;
+  }
+
+  .tag {
+    display: inline-block; font: 600 0.72rem/1.3 var(--sans); letter-spacing: 0.02em;
+    padding: 0.12rem 0.5rem; border-radius: 999px; vertical-align: 0.1em; white-space: nowrap;
+  }
+  .tag-note { font-weight: 400; }
+  .tag-research { background: var(--research-bg); color: var(--research-fg); }
+  .tag-clinical { background: var(--clinical-bg); color: var(--clinical-fg); }
+  .tag-lived { background: var(--lived-bg); color: var(--lived-fg); }
+  .tag-inference { background: var(--inference-bg); color: var(--inference-fg); }
+
+  .table-wrap {
+    overflow-x: auto; margin: 1rem 0 1.6rem; border: 1px solid var(--line); border-radius: 10px;
+    background: var(--surface);
+  }
+  table { border-collapse: collapse; width: 100%; min-width: 36rem; font-size: 0.93rem; line-height: 1.5; }
+  th, td { text-align: left; vertical-align: top; padding: 0.7rem 0.85rem; border-bottom: 1px solid var(--line); }
+  th { font-weight: 700; background: var(--accent-soft); }
+  tr:last-child td { border-bottom: 0; }
+  td .tag { white-space: normal; }
+
+  footer {
+    border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem;
+  }
+  .footer-inner { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+
+  @media print {
+    nav.toc, .jump, .skip { display: none; }
+    body { background: #fff; color: #000; font-size: 11pt; }
+    .layout { display: block; }
+    a { color: #000; }
+    .table-wrap { overflow: visible; border: 0; }
+    table { min-width: 0; }
+    h2[id^="part-"] { background: none; color: #000; border-top: 3px solid #000; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the guide</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">For couples · Plain language · Evidence-labelled</p>
+    <h1>AuDHD, sex and long&#8209;term relationships</h1>
+    <p class="subtitle">A starter guide for both partners</p>
+    <ul class="jump" aria-label="Jump to a part">
+      <li><a href="#start-here-together">Start here</a></li>
+      <li><a href="#part-1">For the AuDHD partner</a></li>
+      <li><a href="#part-2">For the neurotypical partner</a></li>
+      <li><a href="#part-3">For both of you</a></li>
+    </ul>
+    <p class="meta">Last checked December 2026. Support listings focus on Ontario, Canada.</p>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="toc" aria-label="Contents">
+    <details open>
+      <summary>Contents</summary>
+      <ol><li><a href="#start-here-together">Start here, together</a><ol><li><a href="#the-best-first-reads-and-listens">The best first reads and listens</a></li></ol></li><li><a href="#part-1">Part 1: For the AuDHD partner</a><ol><li><a href="#how-audhd-shows-up-in-intimacy">How AuDHD shows up in intimacy</a></li><li><a href="#tools-couples-can-try">Tools couples can try</a></li><li><a href="#medication-and-sex">Medication and sex</a></li></ol></li><li><a href="#part-2">Part 2: For the neurotypical partner</a><ol><li><a href="#what-partner-research-finds">What partner research finds</a></li><li><a href="#about-cassandra-syndrome">About "Cassandra syndrome"</a></li><li><a href="#reading-the-signals-without-taking-them-personally">Reading the signals without taking them personally</a></li><li><a href="#what-to-do-and-what-to-stop-doing">What to do, and what to stop doing</a></li></ol></li><li><a href="#part-3">Part 3: For both of you</a><ol><li><a href="#what-the-evidence-says">What the evidence says</a></li><li><a href="#getting-help-in-ontario">Getting help in Ontario</a></li><li><a href="#resource-list">Resource list</a></li><li><a href="#books-to-skip">Books to skip</a></li><li><a href="#what-nobody-has-studied-yet">What nobody has studied yet</a></li><li><a href="#the-short-version">The short version</a></li></ol></li></ol>
+    </details>
+  </nav>
+  <main id="content">
+<p class="lead">No research exists on sex for adults who are both autistic and ADHD (AuDHD), or for their partners, and no strong book covers AuDHD people in long-term relationships. A 2024 systematic review found <strong>zero studies on the combined group</strong> (<a href="https://salford-repository.worktribe.com/output/2663393/broad-perspectives-of-the-experience-of-romantic-relationships-and-sexual-education-in-neurodivergent-adolescents-and-young-adults">Smusz et al. 2024</a>). This guide pieces together ADHD research, autism research and AuDHD lived experience.</p>
+<p>For both partners, the evidence points the same way: <strong>what hurts sex usually starts outside the bedroom, and so do the fixes.</strong> In long-term autistic couples, feeling that your partner responds to you was the only significant predictor of relationship satisfaction (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10576901/">Yew et al. 2023</a>). In ADHD couples, the biggest barriers to sex were time, energy and leftover anger, with lost attraction among the smallest (<a href="https://psychologytoday.com/intl/blog/sex-matters/201910/barriers-better-sex-life-when-one-partner-has-adhd">Tuckman 2019</a>).</p>
+<p>The practical path: share the household and ADHD-management load so neither partner becomes the manager; talk about sex plainly, outside the bedroom; map sensory needs and read a sensory "no" as information, not rejection; plan intimacy for low-overload times; and get support from sources that don't cast either partner as the problem.</p>
+<p class="howto"><strong>How to read this guide.</strong> Part 1 is written for the AuDHD partner, Part 2 for the neurotypical partner, Part 3 for both — and each partner will get something from the other's part. Each claim carries a label: <span class="tag tag-research">Research</span> means peer-reviewed. <span class="tag tag-clinical">Clinical</span> means a credentialed clinician or educator, not peer-reviewed. <span class="tag tag-lived">Lived experience</span> means personal accounts. <span class="tag tag-inference">Inference</span> means this guide's own synthesis, untested. Listing a practitioner, group, book or podcast is not an endorsement, and nothing here is medical or therapeutic advice.</p>
+<h2 id="start-here-together">Start here, together</h2>
+<p>You don't need to read this whole guide. Here's a gentle way in, built from what the sources below recommend. Go at your own pace and skip any step that doesn't fit. <span class="tag tag-inference">Inference<span class="tag-note">, based on the sources cited</span></span></p>
+<ol class="steps">
+<li><strong>Listen to one episode together.</strong> <a href="https://understood.org/en/podcasts/sorry-i-missed-this/adhd-and-sex">"ADHD and sex" on <em>Sorry, I Missed This</em></a> is free and non-blaming. It gives you shared language to start from.</li>
+<li><strong>Each read one short piece on your own.</strong> The AuDHD partner: <a href="https://the-adhd-womens-wellbe.captivate.fm/episode/sara-louise-ackrill-bontle-senne">the Ackrill &amp; Senne podcast episode</a>. The neurotypical partner: <a href="https://chadd.org/attention-article/your-keys-to-a-happier-adhd-relationship/">Tuckman's partner tips</a>.</li>
+<li><strong>Read the sensory guide together.</strong> <a href="https://www.scarleteen.com/read/sex-sexuality/learning-autistic-people-about-sensory-accommodation-during-sex">Scarleteen's sense-by-sense guide</a> helps you both see a sensory "no" as information, not rejection.</li>
+<li><strong>Have one calm talk, not in bed.</strong> Fill in a yes/no/maybe list that includes sensory items like light, sound, smell and temperature. Agree a stop signal that works without words.</li>
+<li><strong>Pick one tool to try for a few weeks.</strong> See <a href="#tools-couples-can-try">Tools couples can try</a>. One is plenty.</li>
+<li><strong>Get support if you want it.</strong> See <a href="#getting-help-in-ontario">Getting help in Ontario</a> for groups and therapists.</li>
+</ol>
+<h3 id="the-best-first-reads-and-listens">The best first reads and listens</h3>
+<div class="table-wrap" role="region" aria-label="Table (scrolls sideways on small screens)" tabindex="0"><table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>Best for</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://understood.org/en/podcasts/sorry-i-missed-this/adhd-and-sex">"ADHD and sex," <em>Sorry, I Missed This</em></a> — free podcast, Aug 2024</td>
+<td>Both</td>
+<td>Sex therapist Ari Tuckman on why sharing the load matters more than technique, and how to handle different levels of desire without blame. <span class="tag tag-clinical">Clinical</span></td>
+</tr>
+<tr>
+<td><a href="https://www.scarleteen.com/read/sex-sexuality/learning-autistic-people-about-sensory-accommodation-during-sex">Scarleteen, "Learning Autistic: People About Sensory Accommodation During Sex"</a> — free article, 2026</td>
+<td>Both</td>
+<td>An autistic author goes through sex one sense at a time. The most practical free sensory resource found. <span class="tag tag-lived">Lived experience</span></td>
+</tr>
+<tr>
+<td><a href="https://the-adhd-womens-wellbe.captivate.fm/episode/sara-louise-ackrill-bontle-senne">Ackrill &amp; Senne on <em>ADHD Women's Wellbeing</em></a> — free podcast</td>
+<td>AuDHD partner</td>
+<td>Neurodivergent authors on desire that shows up after things start, talking at calm times, and masking. Aimed at women. <span class="tag tag-lived">Lived experience</span></td>
+</tr>
+<tr>
+<td><a href="https://www.routledge.com/ADHD-and-Sex-A-Workbook-for-Exploring-Sexuality-and-Increasing-Intimacy/Piche/p/book/9781032710464">Lyne Piché, <em>ADHD and Sex</em> workbook</a> — book, 2024</td>
+<td>AuDHD partner (partners welcome)</td>
+<td>By a Canadian psychologist and sex therapist. Has chapters on sensory issues, transitions and anxiety. <span class="tag tag-clinical">Clinical</span></td>
+</tr>
+<tr>
+<td><a href="https://chadd.org/attention-article/your-keys-to-a-happier-adhd-relationship/">Tuckman, "Your keys to a happier ADHD relationship"</a> — free article, 2022</td>
+<td>Neurotypical partner</td>
+<td>Short do's and don'ts that blame the dynamic, not either person. <span class="tag tag-clinical">Clinical</span></td>
+</tr>
+<tr>
+<td><a href="https://www.autistica.org.uk/blog/relationships-and-autism-webinar-takeaways-transcript">Autistica, "Relationships and autism" webinar</a> — free transcript, 2024</td>
+<td>Neurotypical partner</td>
+<td>Neurodivergent researchers: ask directly, drop default romantic scripts, meet both partners' needs. <span class="tag tag-research">Research<span class="tag-note">, small studies</span></span></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="part-1">Part 1: For the AuDHD partner</h2>
+<h3 id="how-audhd-shows-up-in-intimacy">How AuDHD shows up in intimacy</h3>
+<p>AuDHD often pulls in two directions at once, and sex is one place that shows. Megan Anna Neff, an AuDHD clinical psychologist, surveyed more than 3,200 AuDHD adults. They named four common pulls: <strong>novelty vs routine, seeking sensation vs being overwhelmed by it, a "double mask" hiding both autistic and ADHD traits, and "wired and tired" burnout</strong> (<a href="https://www.psychotherapynetworker.org/article/the-audhd-paradox/">Neff 2026</a>). <span class="tag tag-clinical">Clinical<span class="tag-note">; her article isn't about sex</span></span> Below, those pulls are applied to sex.</p>
+<h4 id="wanting-something-new-needing-to-know-whats-coming">Wanting something new, needing to know what's coming</h4>
+<p>People with ADHD tend to report broader sexual interests (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9915044">Young et al. 2023</a>). Autistic people more often find uncertainty a barrier and want clear, explicit communication (<a href="https://link.springer.com/content/pdf/10.1007/s10803-023-06109-0.pdf">Sala et al. 2023</a>). <span class="tag tag-research">Research</span> One way to hold both is <strong>planned novelty</strong>: try new things, but agree on them ahead of time, at a set time, with an easy way out. <span class="tag tag-inference">Inference<span class="tag-note">; not tested</span></span></p>
+<h4 id="senses-that-swing-between-seeking-and-avoiding">Senses that swing between seeking and avoiding</h4>
+<p>Touch is the sense autistic people mention most. Some find light touch almost painful; some seek firm pressure. Talking with a partner was the most common way people coped (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8992905">Gray et al. 2021</a>). <span class="tag tag-research">Research</span></p>
+<p>A 2026 Canadian study of 144 autistic adults in relationships linked sensory sensitivity to more sexual <strong>distress</strong> — especially smell, balance and body position — but not directly to satisfaction (<a href="https://www.psypost.org/sensory-processing-differences-linked-to-sexual-distress-in-autistic-adults/">Petruzzello &amp; D'Entremont 2026</a>). <span class="tag tag-research">Research</span> So sensory adjustments mostly make sex more comfortable; they don't create desire. For AuDHD people, seeking and avoiding can alternate from day to day. No study has looked at that during sex.</p>
+<h4 id="masking-twice-costs-more">Masking twice costs more</h4>
+<p>Masking means hiding your natural reactions to fit in. Neurodivergent authors Ackrill and Senne say masking and people-pleasing wear down intimacy, and that feeling safe is what lets you drop the mask (<a href="https://the-adhd-womens-wellbe.captivate.fm/episode/sara-louise-ackrill-bontle-senne">episode</a>). <span class="tag tag-lived">Lived experience</span> With ADHD, fear of rejection can lead to saying yes when you mean no (<a href="https://understood.org/en/podcasts/adhd-aha/adhd-sex-consent">ADHD Aha!</a>). <span class="tag tag-clinical">Clinical</span> Separating "I'm willing to" from "I want to" helps (<a href="https://understood.org/en/podcasts/sorry-i-missed-this/understanding-consent-adhd">Wheel of Consent episode</a>). <span class="tag tag-clinical">Clinical</span></p>
+<h4 id="low-energy-can-look-like-low-desire">Low energy can look like low desire</h4>
+<p>In a survey of couples where one partner has ADHD, the biggest barriers to sex were lack of time and energy and bad feelings carried over from the day — not problems during sex (<a href="https://trustory.fm/theadhdpodcast/adhd407/">The ADHD Podcast ep. 407</a>). <span class="tag tag-clinical">Clinical<span class="tag-note">, survey</span></span> No study links autistic burnout to libido. Lower or absent desire is also within the normal range for autistic people, who are much more likely to identify as asexual (<a href="https://reframingautism.org.au/the-sexual-health-orientation-and-activity-of-autistic-adolescents-and-adults-a-summary-for-non-academics/">Weir et al. 2021</a>). <span class="tag tag-research">Research</span> Low desire isn't automatically a problem, but a gap between partners still needs working out together.</p>
+<h4 id="getting-started-and-staying-present">Getting started, and staying present</h4>
+<p>Starting tasks, remembering plans and sensing time are all harder with ADHD, so scheduling sex can help (<a href="https://understood.org/en/podcasts/adhd-aha/adhd-sex-consent">ADHD Aha!</a>). <span class="tag tag-clinical">Clinical</span> If your mind drifts during sex, notice it and gently come back, rather than spiralling (<a href="https://understood.org/en/podcasts/sorry-i-missed-this/adhd-and-sex">Tuckman</a>). <span class="tag tag-clinical">Clinical</span> Many people's desire is <strong>responsive</strong>: it shows up after things start, not before (<a href="https://the-adhd-womens-wellbe.captivate.fm/episode/sara-louise-ackrill-bontle-senne">Ackrill &amp; Senne</a>). <span class="tag tag-lived">Lived experience</span></p>
+<h3 id="tools-couples-can-try">Tools couples can try</h3>
+<p>These work best done together, so the neurotypical partner should read this section too. <strong>None of them has been tested in a trial with autistic, ADHD or AuDHD adults.</strong> They fit what the research shows helps — being explicit, controlling sensory input, adding structure, responding to each other — and clinicians or neurodivergent writers recommend them. Sex educator Emily Nagoski says plainly that nobody yet knows what works best for mixed-neurotype couples (<a href="https://bigthink.com/series/great-question/neurodiversity-sex/">Big Think</a>). Start with one or two.</p>
+<div class="table-wrap" role="region" aria-label="Table (scrolls sideways on small screens)" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it helps with</th>
+<th>How it works</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Share the load first</td>
+<td>Resentment, one partner "parenting" the other, low energy</td>
+<td>Use shared calendars and apps so neither partner manages the other. Split tasks by strengths. Never make sex a reward for chores.</td>
+<td><a href="https://understood.org/en/podcasts/sorry-i-missed-this/adhd-and-sex">Tuckman</a>, <a href="https://www.goodreads.com/author_blog_posts/25228889-understanding-parent-child-dynamics-in-couples-with-adhd">Orlov team</a> <span class="tag tag-clinical">Clinical</span></td>
+</tr>
+<tr>
+<td>Talk at a calm time, not in bed</td>
+<td>Masking, fear of rejection, uncertainty</td>
+<td>Fill in a yes/no/maybe list together, including sensory items. Revisit it now and then.</td>
+<td><a href="https://the-adhd-womens-wellbe.captivate.fm/episode/sara-louise-ackrill-bontle-senne">Ackrill &amp; Senne</a> <span class="tag tag-lived">Lived experience</span>; <a href="https://www.sieccan.org/_files/ugd/283cae_e34ee0b9589d4d12b0b58d343791f94e.pdf">SIECCAN-hosted sheet</a> <span class="tag tag-clinical">Clinical</span></td>
+</tr>
+<tr>
+<td>Sensory map, every sense</td>
+<td>Sensory discomfort</td>
+<td>List what helps and what hurts for each sense, including balance, temperature and pain. Keep white noise, low light, unscented products and a spare blanket nearby.</td>
+<td><a href="https://www.scarleteen.com/read/sex-sexuality/learning-autistic-people-about-sensory-accommodation-during-sex">Scarleteen</a> <span class="tag tag-lived">Lived experience</span></td>
+</tr>
+<tr>
+<td>A stop signal without words</td>
+<td>Shutdown, overload, changing your mind</td>
+<td>Agree a word, a tap or a hand squeeze. Either of you can stop at any time.</td>
+<td><a href="https://www.sieccan.org/_files/ugd/283cae_e34ee0b9589d4d12b0b58d343791f94e.pdf">SIECCAN-hosted sheet</a> <span class="tag tag-clinical">Clinical</span></td>
+</tr>
+<tr>
+<td>Low-pressure ways to start</td>
+<td>Anxiety about starting, trouble getting going</td>
+<td>Start by text, emoji or GIF. That can be a strength, not a workaround.</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10902275">Pearson &amp; Hodgetts 2024</a> <span class="tag tag-research">Research<span class="tag-note">, n = 6</span></span></td>
+</tr>
+<tr>
+<td>Planned, low-input times</td>
+<td>Overload, energy, executive function</td>
+<td>Plan sex for when you're not already overstimulated — maybe earlier in the day — and leave an hour or two. ADHD couples may prefer flexible "windows" to fixed slots.</td>
+<td><a href="https://www.sieccan.org/_files/ugd/283cae_e34ee0b9589d4d12b0b58d343791f94e.pdf">SIECCAN</a>, <a href="https://www.adhdmarriage.com/newsletter/schedule-or-not-schedule-question">ADHD &amp; Marriage, quoting Tuckman</a> <span class="tag tag-clinical">Clinical</span></td>
+</tr>
+<tr>
+<td>Gradual touch, one sense at a time</td>
+<td>Touch sensitivity</td>
+<td>Start with neutral areas like calves or feet. Don't add sight and sound at the same time.</td>
+<td><a href="https://neuroclastic.com/sensory-sex-hacks-for-autistics/">NeuroClastic</a> <span class="tag tag-lived">Lived experience</span></td>
+</tr>
+<tr>
+<td>The "three-minute game"</td>
+<td>People-pleasing, not knowing what you want</td>
+<td>A short, structured exercise from the Wheel of Consent for practising asking and saying no.</td>
+<td><a href="https://understood.org/en/podcasts/sorry-i-missed-this/understanding-consent-adhd">Betty Martin on <em>Sorry, I Missed This</em></a> <span class="tag tag-clinical">Clinical</span></td>
+</tr>
+<tr>
+<td>Widen what counts; a touch-only month</td>
+<td>Different desire levels, pressure</td>
+<td>Treat closeness without sex as real connection. A month of touch without sex can rebuild desire without pressure.</td>
+<td><a href="https://understood.org/en/podcasts/sorry-i-missed-this/adhd-and-sex">Tuckman</a> <span class="tag tag-clinical">Clinical</span>; <a href="https://the-adhd-womens-wellbe.captivate.fm/episode/sara-louise-ackrill-bontle-senne">Ackrill &amp; Senne</a> <span class="tag tag-lived">Lived experience</span></td>
+</tr>
+<tr>
+<td>Gentle refocus</td>
+<td>Drifting attention during sex</td>
+<td>Notice, don't panic, come back to your body. Piché's workbook has grounding exercises.</td>
+<td><a href="https://www.routledge.com/ADHD-and-Sex-A-Workbook-for-Exploring-Sexuality-and-Increasing-Intimacy/Piche/p/book/9781032710464">Piché</a> <span class="tag tag-clinical">Clinical</span></td>
+</tr>
+<tr>
+<td>Aftercare and a short check-in</td>
+<td>Overload, repair</td>
+<td>Plan recovery time. Briefly note what worked while it's fresh.</td>
+<td><a href="https://www.buzzsprout.com/2448890/episodes/17582335-i-want-to-rip-my-skin-off-sensory-hell-and-sex">Brain Trash S2E3</a> <span class="tag tag-clinical">Clinical</span></td>
+</tr>
+</tbody>
+</table></div>
+<p class="callout"><strong>One caution.</strong> Some autistic adults report using numbing gels, alcohol or drugs to get through sensory overload during sex (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8992905">Gray et al. 2021</a>). That's reported here as something people do, not a recommendation. Needing them is a sign to change the sensory set-up or get support.</p>
+<h3 id="medication-and-sex">Medication and sex</h3>
+<p><strong>No study has looked at sexual side effects in AuDHD adults</strong>, or in people taking a stimulant and an antidepressant together. What exists is about ADHD alone and mostly low quality. Talk to your prescriber; don't change doses on your own.</p>
+<ul>
+<li><strong>Methylphenidate (Ritalin, Concerta):</strong> effects go both ways. Libido rose in small trials; in a six-year study, 17% of 112 people reported lower libido. A few case reports found it eased antidepressant-related sexual problems (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12114644/">Bieś et al. 2025</a>). <span class="tag tag-research">Research<span class="tag-note">, weak</span></span></li>
+<li><strong>Stimulants in young adults:</strong> a records study of 17–20-year-olds linked stimulants to higher libido and more risky sexual behaviour, and in men to more erection problems (<a href="https://www.sexhealthmatters.org/patients/news/young-adults-with-adhd-what-kind-of-medication-is-better-for-long-term-sexual-health">Hale et al. 2025</a>). <span class="tag tag-research">Research</span></li>
+<li><strong>Satisfaction:</strong> in a Canadian/UK survey, medication wasn't linked to sexual satisfaction (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9915044">Young et al. 2023</a>). <span class="tag tag-research">Research</span></li>
+<li><strong>Timing:</strong> survey data didn't support always timing sex for when stimulants are working (<a href="https://trustory.fm/theadhdpodcast/adhd407/">Tuckman, ep. 407</a>). <span class="tag tag-clinical">Clinical</span></li>
+<li><strong>For AuDHD people:</strong> ADHD medication can bring out autistic traits it had covered up (<a href="https://lens.monash.edu/audhd-means-being-autistic-and-having-adhd-and-it-can-look-very-different-to-a-single-diagnosis/">May 2026</a>). No one has studied whether that changes sensory comfort during sex.</li>
+</ul>
+<p>Worth asking your prescriber: did desire, arousal or orgasm change when a medication started or changed? Does dose timing matter for evenings? Is another option worth discussing if side effects continue? Many clinicians don't ask about sex, so you may need to raise it.</p>
+<h2 id="part-2">Part 2: For the neurotypical partner</h2>
+<h3 id="what-partner-research-finds">What partner research finds</h3>
+<p>If you're the neurotypical partner, research recognises what you may be going through. But read it with one caution: <strong>most partner studies recruit through support groups for struggling partners</strong>, mostly middle-aged women with autistic men (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10576901/">Yew et al. 2023</a>; <a href="https://pacja.org.au/article/77496-relationship-counselling-recommendations-for-partnerships-involving-autistic-adults-a-scoping-review">Stafford 2023</a>). <span class="tag tag-research">Research</span> That shows what struggling partners experience, not what will happen in your relationship. No study covers partners of AuDHD people.</p>
+<h4 id="responsiveness-matters-most">Responsiveness matters most</h4>
+<p>In one study, non-autistic partners reported lower sexual and relationship satisfaction than autistic participants. The two groups weren't matched couples. <strong>Feeling that your partner responds to you was the only thing that predicted relationship satisfaction</strong> — sexual satisfaction didn't (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10576901/">Yew et al. 2023</a>). <span class="tag tag-research">Research</span> Another study found neurotypical partners often carry a high caregiving load, linked to lower satisfaction (<a href="https://cambridge.org/core/journals/journal-of-relationships-research/article/caregiver-burden-and-relationship-satisfaction-in-asdnt-relationships/30F2E4E23FA215944DF7BA42380579EF">Millar-Powell &amp; Warburton 2020</a>). <span class="tag tag-research">Research<span class="tag-note">; abstract only</span></span></p>
+<h4 id="a-prompting-cycle-can-wear-you-both-down">A prompting cycle can wear you both down</h4>
+<p>In interviews with 44 people, neurotypical partners described <strong>"needing more"</strong> emotional connection, and autistic partners <strong>"needing less."</strong> Neurotypical partners filled the gap by prompting — questions, reminders, step-by-step instructions. Over time autistic partners came to rely on the prompts or avoided them by withdrawing. Neurotypical partners described feeling like caretakers, "drained and depleted" (<a href="https://journals.sagepub.com/doi/10.1177/02654075231161308">Wilson et al. 2023</a>). <span class="tag tag-research">Research</span> Each person's move drives the other's, so neither person is the cause. <span class="tag tag-inference">Inference</span></p>
+<h4 id="on-the-adhd-side">On the ADHD side</h4>
+<p>In 100 Israeli couples where the man had ADHD, 59% of the women reported mild to moderately severe depressive symptoms, and many described being the household "CEO" (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11520260">Zeides Taubin et al. 2024</a>). <span class="tag tag-research">Research</span> But in an older controlled study, spouses of adults with ADHD were no less satisfied than other spouses on average — and <strong>the partners with ADHD rated their marriages worse than their spouses did</strong> (<a href="https://pubmed.ncbi.nlm.nih.gov/15669597/">Eakin et al. 2004</a>). <span class="tag tag-research">Research<span class="tag-note">; small</span></span> Don't assume you're the only one struggling.</p>
+<h3 id="about-cassandra-syndrome">About "Cassandra syndrome"</h3>
+<p>You may come across this term in partner forums. <strong>It isn't a recognised diagnosis</strong>, and no study has shown it exists as a syndrome. A UK couples counsellor, Maxine Aston, coined it in the mid-2000s to describe partners' distress when their emotional needs go unmet; even its supporters say the evidence is anecdotal (<a href="https://affectivedeprivation.blogspot.com">Simons &amp; Thompson 2009</a>). <span class="tag tag-clinical">Clinical<span class="tag-note">, grey literature</span></span></p>
+<p>Autistic writers argue that some Cassandra groups blame autism for problems that have other causes, including abuse (<a href="https://neuroclastic.com/aspergers-and-hate-groups/">NeuroClastic</a>). <span class="tag tag-lived">Lived experience</span> The "double empathy problem" holds that misunderstanding between autistic and non-autistic people runs both ways (<a href="https://kar.kent.ac.uk/62639">Milton 2012</a>). <span class="tag tag-research">Research</span> Counsellor Sarah Swenson says the label describes partners' pain without explaining its cause — and that the pain is real (<a href="https://sarahswensonlmhc.substack.com/p/why-cassandra-syndrome-doesnt-explain">Swenson 2023</a>). <span class="tag tag-clinical">Clinical</span></p>
+<p class="callout"><strong>A fair reading:</strong> loneliness, exhaustion and grief are real and documented; they count without a label. What the label adds is a one-sided story about cause, which the evidence doesn't support. And <strong>abuse is never explained by neurotype</strong> — if there's coercion or control in a relationship, treat it as its own problem. <span class="tag tag-inference">Inference</span></p>
+<h3 id="reading-the-signals-without-taking-them-personally">Reading the signals without taking them personally</h3>
+<h4 id="a-sensory-no-is-about-the-input-not-about-you">A sensory "no" is about the input, not about you</h4>
+<p>Clinicians who work with these couples often see <strong>sensory avoidance mistaken for rejection</strong> (<a href="https://www.bps.org.uk/psychologist/understanding-challenges-face-autistic-partner-relationship">Attwood &amp; Aston, BPS 2025</a>). <span class="tag tag-clinical">Clinical</span> Autistic people in one study valued closeness but reported touch overload, and <strong>communication that landed badly turned touch into a barrier</strong> (<a href="https://link.springer.com/content/pdf/10.1007/s10803-023-06109-0.pdf">Sala et al. 2023</a>). <span class="tag tag-research">Research</span> The goal isn't for the autistic partner to put up with touch, but to find ways that meet <strong>both</strong> partners' needs (<a href="https://www.autistica.org.uk/blog/relationships-and-autism-webinar-takeaways-transcript">Autistica</a>). <span class="tag tag-lived">Lived experience</span></p>
+<p>When touch is turned down, try asking "what about this input?" rather than "what about me?" If you want more touch or sex than your partner, that's a shared problem to work out together — not proof you're unwanted, and not something you just have to accept. <span class="tag tag-inference">Inference</span></p>
+<h4 id="your-own-desire-has-brakes">Your own desire has brakes</h4>
+<p>In Tuckman's ADHD couples survey, partners described resenting that their partner seemed like "another child," and that attention came mainly when their partner wanted sex. Anger and tiredness were top barriers; <strong>"no longer attracted" was one of the smallest</strong> (<a href="https://psychologytoday.com/intl/blog/sex-matters/201910/barriers-better-sex-life-when-one-partner-has-adhd">Tuckman 2019</a>). <span class="tag tag-clinical">Clinical<span class="tag-note">, survey</span></span></p>
+<p>Emily Nagoski's model explains why: desire has an accelerator and brakes, and stress and relationship strain press the brakes (<a href="https://buttondown.com/enagoski/archive/the-dual-control-model-21-12-22/">Nagoski 2021</a>). <span class="tag tag-clinical">Clinical</span> If your desire has faded, the load and resentment may be braking it — that's different from losing attraction. <strong>Ease the brakes (load, unresolved grievances) before adding novelty.</strong> <span class="tag tag-inference">Inference</span></p>
+<h3 id="what-to-do-and-what-to-stop-doing">What to do, and what to stop doing</h3>
+<h4 id="step-out-of-the-manager-role">Step out of the manager role</h4>
+<p>This advice comes mainly from sex therapist Ari Tuckman (<a href="https://chadd.org/attention-article/your-keys-to-a-happier-adhd-relationship/">CHADD 2022</a>) and Melissa Orlov (<a href="https://chadd.org/attention-article/becoming-partners-again/">CHADD 2019</a>). <span class="tag tag-clinical">Clinical</span></p>
+<ul>
+<li><strong>Blame the pattern, not each other.</strong></li>
+<li><strong>Don't become the decider by default.</strong> Give your partner an equal say.</li>
+<li><strong>Separate ADHD from preference.</strong> Forgetting to make the bed is ADHD; not caring about a made bed is a preference.</li>
+<li><strong>Make requests that leave room for a no</strong> or an alternative.</li>
+<li><strong>Skip the "Have you done it yet?" check-ins</strong> — they're heard as "You've failed again."</li>
+<li><strong>Ask for one thing at a time</strong>, clearly, ideally in writing. That respects a real capacity limit (<a href="https://embrace-autism.com/audhd-and-relationships-part-ii/">Embrace Autism</a>). <span class="tag tag-lived">Lived experience</span></li>
+<li><strong>Never trade sex for chores.</strong></li>
+<li><strong>Make room for fun.</strong> It gives you both more patience.</li>
+</ul>
+<h4 id="make-intimacy-explicit-and-plan-it-together">Make intimacy explicit, and plan it together</h4>
+<p>In small studies, neurotypical partners did better when they stopped waiting for spontaneous affection and asked for what they wanted. Couples who let go of standard romantic scripts reported more resilience (<a href="https://www.autistica.org.uk/blog/relationships-and-autism-webinar-takeaways-transcript">Autistica</a>). <span class="tag tag-research">Research<span class="tag-note">, very small</span></span> Clear signals for starting intimacy help (<a href="https://pacja.org.au/article/77496-relationship-counselling-recommendations-for-partnerships-involving-autistic-adults-a-scoping-review">Stafford 2023</a>). <span class="tag tag-research">Research</span></p>
+<p>A workable order: <strong>ease the load and raise grievances outside the bedroom first, then try intimacy without waiting for everything to be fixed.</strong> Agree who starts, so you're not always the reminder. <span class="tag tag-inference">Inference</span> And because responsiveness matters so much, you can ask for a "no" that acknowledges you, offers an alternative and comes back later. <span class="tag tag-inference">Inference</span></p>
+<h4 id="look-after-yourself-on-purpose">Look after yourself on purpose</h4>
+<p>Therapist Susan Tschudi warns that over-helping leads to chronic anxiety (<a href="https://chadd.org/?p=8408">CHADD 2018</a>). <span class="tag tag-clinical">Clinical</span> Keep asking for what you need, however many times you've asked. Keep a <strong>"Won't do / Will do" list</strong> for your boundaries.</p>
+<p>Looking after yourself is the one partner strategy with numbers behind it: women who <strong>exercised, took personal time and saw friends</strong> had fewer depressive symptoms (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11520260">Zeides Taubin et al. 2024</a>). <span class="tag tag-research">Research<span class="tag-note">; correlational</span></span> Deciding what's negotiable for you is legitimate, though no research guides it.</p>
+<h2 id="part-3">Part 3: For both of you</h2>
+<h3 id="what-the-evidence-says">What the evidence says</h3>
+<p>The research on autism and ADHD separately is the best we have, but it's still a stand-in. Roughly 30–50% of autistic people also have ADHD, and most studies don't check for it (<a href="https://lens.monash.edu/audhd-means-being-autistic-and-having-adhd-and-it-can-look-very-different-to-a-single-diagnosis/">May 2026</a>). Most samples are online, self-selected and mostly white, so treat the numbers as signals, not standards to measure yourselves against.</p>
+<div class="table-wrap" role="region" aria-label="Table (scrolls sideways on small screens)" tabindex="0"><table>
+<thead>
+<tr>
+<th>Finding</th>
+<th>How solid</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>In long-term autistic couples, <strong>feeling your partner responds to you</strong> was the only significant predictor of relationship satisfaction.</td>
+<td>Moderate (160 people)</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10576901/">Yew et al. 2023</a></td>
+</tr>
+<tr>
+<td>Non-autistic partners reported lower sexual and relationship satisfaction than autistic participants (not matched couples, mostly from support groups).</td>
+<td>Moderate</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10576901/">Yew et al. 2023</a></td>
+</tr>
+<tr>
+<td>When the ADHD partner is seen to put real effort into managing ADHD, couples have sex about <strong>92 vs 55 times a year</strong>.</td>
+<td>Suggestive (large survey, not peer-reviewed)</td>
+<td><a href="https://trustory.fm/theadhdpodcast/adhd407/">Tuckman, ep. 407</a></td>
+</tr>
+<tr>
+<td>ADHD is linked to higher desire, lower sexual satisfaction and more sexual difficulties.</td>
+<td>Moderate (review of small studies)</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/32402814/">Soldati et al. 2020</a></td>
+</tr>
+<tr>
+<td>Sensory sensitivity in autistic adults is linked to sexual distress, not directly to satisfaction.</td>
+<td>Moderate (144 people)</td>
+<td><a href="https://www.psypost.org/sensory-processing-differences-linked-to-sexual-distress-in-autistic-adults/">Petruzzello &amp; D'Entremont 2026</a></td>
+</tr>
+<tr>
+<td>Autistic people are much more likely to be asexual, bisexual or gay.</td>
+<td>Strong (2,386 people)</td>
+<td><a href="https://reframingautism.org.au/the-sexual-health-orientation-and-activity-of-autistic-adolescents-and-adults-a-summary-for-non-academics/">Weir et al. 2021</a></td>
+</tr>
+<tr>
+<td>Neurotypical partners compensate with prompting, which can become a cycle that drains both.</td>
+<td>Moderate (44 interviews)</td>
+<td><a href="https://journals.sagepub.com/doi/10.1177/02654075231161308">Wilson et al. 2023</a></td>
+</tr>
+<tr>
+<td>Spouses of adults with ADHD weren't less satisfied on average; the ADHD partners rated the marriage worse.</td>
+<td>Weak (small, 2004)</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/15669597/">Eakin et al. 2004</a></td>
+</tr>
+<tr>
+<td>Partners' own exercise, personal time and friendships went with better wellbeing.</td>
+<td>Moderate (100 couples, correlational)</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11520260">Zeides Taubin et al. 2024</a></td>
+</tr>
+<tr>
+<td>Anything specific to AuDHD sex, desire, or partners of AuDHD people</td>
+<td><strong>None found</strong></td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="getting-help-in-ontario">Getting help in Ontario</h3>
+<p>Nothing here is an endorsement. Confirm fees, availability and fit directly. Everything was checked in November–December 2026.</p>
+<h4 id="therapists">Therapists</h4>
+<p><strong>No Ontario practitioner was found who lists autism, ADHD, couples work and sex therapy together.</strong> One approach: individual support for whoever needs it, a neurodiversity-aware couples therapist, and a sex therapist for intimacy. <span class="tag tag-inference">Inference</span></p>
+<ul>
+<li><strong><a href="https://psychologytoday.com/ca/therapists/melodie-lemay-gaulin-toronto-on/1201946">Dr. Melodie Lemay-Gaulin, PsyD, C.Psych</a></strong> — Toronto, virtual across Ontario. Individual, couple and sex therapy; describes herself as neurodiversity-affirming.</li>
+<li><strong><a href="https://www.psychologytoday.com/ca/therapists/dori-zener-associates-toronto-on/181340">Dori Zener &amp; Associates</a></strong> — Toronto and North York, virtual across Ontario. Neuroaffirming individual and couple therapy that includes partners. $160 individual, $225 couple, sliding scale. No sex therapy listed.</li>
+<li><strong><a href="https://www.psychologytoday.com/ca/therapists/sexuality-adhd-solutions-toronto-on/210288">Diane Délina, RSSW — Sexuality &amp; ADHD Solutions</a></strong> — Ajax and online. Sex therapy with an ADHD focus, not autism. $250 a session, free 15-minute consult.</li>
+<li><strong>Lyne Piché</strong>, the workbook author, practises in BC; whether she sees Ontario clients wasn't checked.</li>
+</ul>
+<p>To search further: the <a href="https://bestco.wildapricot.org/ASTO-member-directory">Association of Sex Therapy in Ontario directory</a>, <a href="https://www.aasect.org/find-professional/1/CAN/T?page=1">AASECT (Canada filter)</a>, or <a href="https://www.psychologytoday.com/ca/therapists/sex-therapy/on/toronto?spec=310">Psychology Today Toronto</a> filtered for ADHD or autism.</p>
+<h4 id="groups-for-the-neurotypical-partner">Groups for the neurotypical partner</h4>
+<p>No Canadian partner group was found, and none covers both ADHD and autism, so a partner may want one of each. All run online.</p>
+<div class="table-wrap" role="region" aria-label="Table (scrolls sideways on small screens)" tabindex="0"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Focus</th>
+<th>Cost</th>
+<th>Status</th>
+<th>Open to Canadians?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://seminars.adhdmarriage.com/pages/non-adhd-partner-support-groups">Orlov Non-ADHD Partner Groups</a></td>
+<td>ADHD</td>
+<td>$280 USD for 7 sessions</td>
+<td>Active; Winter 2027 registration open</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><a href="https://www.neurodiverselove.com/general-7">Neurodiverse Love partner groups</a></td>
+<td>Autism</td>
+<td>Free</td>
+<td>Unconfirmed for 2026 — email first</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td><a href="https://aane.org/?p=150">AANE "Partners of Autistic Individuals"</a></td>
+<td>Autism</td>
+<td>$10–$180; free online forum too</td>
+<td>No 2026 date found</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td><a href="https://www.meetup.com/support-group-for-nt-partners/join/">"Support Group for NT Partners" (UK Meetup)</a></td>
+<td>Autism</td>
+<td>Free</td>
+<td>Active</td>
+<td>Online events appear open; UK hours</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="paying-for-it">Paying for it</h4>
+<p>OHIP generally doesn't cover private therapy, so most people use extended health benefits. Check which titles your plan covers: Registered Psychotherapist, Registered Social Worker or Psychologist. Social workers may bill under "social work services" if that's what your plan covers (<a href="https://www.ocswssw.org/2025/05/29/guidance-to-insurers-on-registrant-titles-and-scope/">OCSWSSW 2025</a>).</p>
+<h4 id="questions-to-ask-a-therapist">Questions to ask a therapist</h4>
+<p>From autistic and ADHD therapist Amy Peters (<a href="https://blog.jkp.com/2026/03/questions-to-ask-a-therapist-to-see-if-they-are-neurodivergent-affirming/">JKP blog 2026</a>):</p>
+<ol>
+<li>What's your understanding of autism and ADHD?</li>
+<li>How do you adapt your approach for neurodivergent clients?</li>
+<li>What do you do if a client feels something isn't working?</li>
+<li>Do you have lived experience or specialised training?</li>
+</ol>
+<p>Added by this guide <span class="tag tag-inference">Inference</span>: How do you work with sensory differences during sex? How do you handle different desire levels without treating either partner as the problem? Have you worked with couples where one partner is both autistic and ADHD?</p>
+<h3 id="resource-list">Resource list</h3>
+<p><strong>Ratings:</strong> <strong>Strong</strong> means a qualified or neurodivergent author, verified, on topic. <strong>Good</strong> means credible but narrower, older or partly checked. <strong>Mixed</strong> means useful with a real caution.</p>
+<h4 id="adhd-and-sex">ADHD and sex</h4>
+<div class="table-wrap" role="region" aria-label="Table (scrolls sideways on small screens)" tabindex="0"><table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>Date</th>
+<th>Rating</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.routledge.com/ADHD-and-Sex-A-Workbook-for-Exploring-Sexuality-and-Increasing-Intimacy/Piche/p/book/9781032710464">Lyne Piché, <em>ADHD and Sex</em> workbook</a></td>
+<td>2024</td>
+<td>Strong</td>
+<td>Canadian author. Focus, transitions, sensory issues, anxiety.</td>
+</tr>
+<tr>
+<td><a href="https://www.routledge.com/ADHD-After-Dark-Better-Sex-Life-Better-Relationship/Tuckman/p/book/9780367223939">Ari Tuckman, <em>ADHD After Dark</em></a></td>
+<td>Routledge</td>
+<td>Strong</td>
+<td>Data-led, written for both partners. Not autism-informed.</td>
+</tr>
+<tr>
+<td><a href="https://understood.org/en/podcasts/sorry-i-missed-this/adhd-and-sex"><em>Sorry, I Missed This</em>, "ADHD and sex"</a> — free</td>
+<td>2024</td>
+<td>Strong</td>
+<td>Best single episode for couples.</td>
+</tr>
+<tr>
+<td><a href="https://www.understood.org/en/podcasts/sorry-i-missed-this/too-much-or-not-enough-adhd-sensory-challenges-and-sex"><em>Sorry, I Missed This</em>, "ADHD sensory challenges and sex"</a> — free</td>
+<td>Not checked</td>
+<td>Good</td>
+<td>Very relevant to AuDHD.</td>
+</tr>
+<tr>
+<td><a href="https://understood.org/en/podcasts/adhd-aha/adhd-sex-consent"><em>ADHD Aha!</em>, "ADHD, sex, and consent"</a> — free</td>
+<td>2025</td>
+<td>Good</td>
+<td>Scheduling, fear of rejection. Content warning: sexual assault.</td>
+</tr>
+<tr>
+<td><a href="https://www.adultingwithadhd.com/episodes/adhd-sex"><em>Adulting with ADHD</em>, "ADHD &amp; Sex with Dr. Lyne Piché"</a> — free</td>
+<td>About 2025</td>
+<td>Good</td>
+<td>Focus, anxiety and sexual difficulties.</td>
+</tr>
+<tr>
+<td><a href="https://www.simonandschuster.ca/books/The-ADHD-Field-Guide-for-Adults/Cate-Osborn/9781668053164">Osborn, Gude &amp; Dyball, <em>The ADHD Field Guide for Adults</em></a></td>
+<td>2026</td>
+<td>Good</td>
+<td>General guide with sections on sex and sensory issues.</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="autism-and-sex">Autism and sex</h4>
+<div class="table-wrap" role="region" aria-label="Table (scrolls sideways on small screens)" tabindex="0"><table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>Date</th>
+<th>Rating</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.scarleteen.com/read/sex-sexuality/learning-autistic-people-about-sensory-accommodation-during-sex">Scarleteen sensory guide</a> — free</td>
+<td>2026</td>
+<td>Strong</td>
+<td>Practical, autistic-authored.</td>
+</tr>
+<tr>
+<td><a href="https://neuroclastic.com/sensory-sex-hacks-for-autistics/">NeuroClastic, "Sensory Sex Hacks for Autistics"</a> — free</td>
+<td>2021</td>
+<td>Good</td>
+<td>Includes a section for partners.</td>
+</tr>
+<tr>
+<td><a href="https://pocketcasts.com/podcast/neurodiverse-love-with-mona-kay/4aa221a0-ebf7-0139-a517-0acc26574db2/sensory-and-sex-ashley-grubbs/90efaf9d-8e7e-4f11-914c-70c6b2782655"><em>Neurodiverse Love</em>, "Sensory and Sex" with Ashley Grubbs</a> — free</td>
+<td>2026</td>
+<td>Good</td>
+<td>Clinical sexologist on common sensory barriers.</td>
+</tr>
+<tr>
+<td><a href="https://www.buzzsprout.com/2448890/episodes/17582335-i-want-to-rip-my-skin-off-sensory-hell-and-sex"><em>Brain Trash</em>, "Sensory Hell and Sex"</a> — free</td>
+<td>2025</td>
+<td>Good</td>
+<td>Touch aversion, scripting, aftercare.</td>
+</tr>
+<tr>
+<td><a href="https://us.jkp.com/products/love-sex-and-longterm-relationships">Sarah Hendrickx, <em>Love, Sex and Long-Term Relationships</em></a></td>
+<td>2008</td>
+<td>Good</td>
+<td>Closest book to the topic; dated language.</td>
+</tr>
+<tr>
+<td><a href="https://microcosmpublishing.com/catalog/books/10468">Biel &amp; Harper, <em>The Autism Relationships Handbook</em></a></td>
+<td>2021</td>
+<td>Good</td>
+<td>Short, autistic co-author; sex coverage not confirmed.</td>
+</tr>
+<tr>
+<td><a href="https://www.routledge.com/Exploring-Autistic-Sexualities-Relationality-and-Genders-Living-Under-a-Double-Rainbow/BertilsdotterRosqvist-Day-Krazinski/p/book/9781032576114"><em>Exploring Autistic Sexualities, Relationality, and Genders</em></a></td>
+<td>2024</td>
+<td>Strong, academic</td>
+<td>All-neurodivergent contributors. Expensive.</td>
+</tr>
+<tr>
+<td><a href="https://aidecanada.ca/learn/health/sexual-behaviours-vocabulary-and-orientations-in-adults-on-the-autism-spectrum">AIDE Canada research summary</a> — free</td>
+<td>Old study</td>
+<td>Good</td>
+<td>Canadian.</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="audhd-specifically">AuDHD specifically</h4>
+<div class="table-wrap" role="region" aria-label="Table (scrolls sideways on small screens)" tabindex="0"><table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>Date</th>
+<th>Rating</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://the-adhd-womens-wellbe.captivate.fm/episode/sara-louise-ackrill-bontle-senne">Ackrill &amp; Senne episode</a> — free; their book <em>The ND Lovers Club</em></td>
+<td>2025</td>
+<td>Good</td>
+<td>The only sex-and-love material found by AuDHD authors. Aimed at women.</td>
+</tr>
+<tr>
+<td><a href="https://embrace-autism.com/audhd-and-relationships-part-i/">Embrace Autism, "AuDHD and relationships" Part I</a> and <a href="https://embrace-autism.com/audhd-and-relationships-part-ii/">Part II</a> — free</td>
+<td>2026</td>
+<td>Good</td>
+<td>Relationships and partner workload; no sex content.</td>
+</tr>
+<tr>
+<td><a href="https://www.psychotherapynetworker.org/article/the-audhd-paradox/">Megan Anna Neff, "The AuDHD Paradox"</a></td>
+<td>2026</td>
+<td>Strong for background</td>
+<td>Explains the push-pull; not about sex.</td>
+</tr>
+<tr>
+<td><a href="https://morganaclementine.substack.com/p/making-relationships-work-as-an-audhder">Morgana Clementine, "Making relationships work as an AuDHDer"</a> — free</td>
+<td>2025</td>
+<td>Good as one voice</td>
+<td>Personal account.</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="for-the-neurotypical-partner">For the neurotypical partner</h4>
+<div class="table-wrap" role="region" aria-label="Table (scrolls sideways on small screens)" tabindex="0"><table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>Date</th>
+<th>Rating</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://chadd.org/attention-article/your-keys-to-a-happier-adhd-relationship/">Tuckman, partner tips (CHADD)</a> — free</td>
+<td>2022</td>
+<td>Strong</td>
+<td>Balanced, practical.</td>
+</tr>
+<tr>
+<td><a href="https://www.autistica.org.uk/blog/relationships-and-autism-webinar-takeaways-transcript">Autistica webinar</a> — free</td>
+<td>2024</td>
+<td>Strong</td>
+<td>Affirming, research-led.</td>
+</tr>
+<tr>
+<td><a href="https://uk.jkp.com/products/armchair-conversations-on-love-and-autism">Eva Mendes, <em>Armchair Conversations on Love and Autism</em></a></td>
+<td>2024</td>
+<td>Good</td>
+<td>Strengths-based; covers emotional connection and sex.</td>
+</tr>
+<tr>
+<td><a href="https://www.adhdmarriage.com/content/couples-guide-thriving-adhd">Orlov &amp; Kohlenberger, <em>The Couple's Guide to Thriving with ADHD</em></a></td>
+<td>—</td>
+<td>Good</td>
+<td>Centres the partner's experience; has a section on sex.</td>
+</tr>
+<tr>
+<td><a href="https://www.ipgbook.com/the-adhd-effect-on-marriage-products-9781886941977.php">Melissa Orlov, <em>The ADHD Effect on Marriage</em></a></td>
+<td>2010, updated 2020</td>
+<td>Mixed</td>
+<td>Names patterns on both sides; not about sex.</td>
+</tr>
+<tr>
+<td><a href="https://www.harvard.com/book/9780981548708">Gina Pera, <em>Is It You, Me, or Adult A.D.D.?</em></a></td>
+<td>—</td>
+<td>Mixed</td>
+<td>Treats ADHD mainly as something to fix; may misread autistic needs.</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="coming-soon">Coming soon</h4>
+<ul>
+<li><a href="https://us.jkp.com/products/the-neurodivergent-and-lgbtq-sex-playbook">Tiga-Rose Nercessian, <em>The Neurodivergent and LGBTQ+ Sex Playbook</em></a> — 21 Jan 2027. Maps sensory needs and desires; covers masking and ADHD medication. Written for queer readers, but the closest fit for AuDHD.</li>
+<li><a href="https://us.jkp.com/products/the-neuroqueer-relationship-survival-guide">CJ de Barra, <em>The Neuroqueer Relationship Survival Guide</em></a> — 21 Jan 2027 (estimated). Leans toward dating.</li>
+<li>Megan Anna Neff, <em>AuDHD Unlocked</em> — spring 2027. Sex coverage unknown.</li>
+</ul>
+<h3 id="books-to-skip">Books to skip</h3>
+<p>Several AuDHD relationship books on library apps and retail sites share the same red flags: no author bio or credentials, publishers with no track record, and "case studies" with no stated source. On a topic like this, made-up examples can pass for real experience.</p>
+<ul>
+<li><a href="https://www.overdrive.com/media/12160013/how-to-love-with-audhd"><em>How to Love with AuDHD</em></a>, Gaetana Yo Tate</li>
+<li><a href="https://www.exlibris.ch/de/buecher-buch/english-books/mildred-kathryn-hardy/loving-someone-with-audhd-autism-adhd/id/9781764352208/"><em>Loving Someone with AuDHD</em></a>, also sold as <em>Your Partner Has Autism AND ADHD—And You're Exhausted…</em>, Mildred Kathryn Hardy</li>
+<li><a href="https://elevenreader.io/audiobooks/when-your-partner-has-autism-and-adhd/publishdrive:6610001115173"><em>When Your Partner Has Autism and ADHD</em></a>, "Duncan Gabriel Chalkboard"</li>
+<li><a href="https://www.audible.co.uk/pd/Autism-ADHD-Relationship-Workbook-for-Couples-Audiobook/B0H7TD724W"><em>Autism &amp; ADHD Relationship Workbook for Couples</em></a></li>
+<li><a href="https://www.hoopladigital.com/series/Shining-Minds/29790308576"><em>The Neurodivergent Couple</em></a></li>
+<li><a href="https://untamedember.kit.com/products/unmasked-sexuality-a-revolutionary-guide-to"><em>Unmasked Sexuality</em></a></li>
+</ul>
+<p>There's no evidence these were written by AI. The concern is that their authors can't be verified and the books cite no evidence. Their contents weren't read. Also treat "Cassandra syndrome" articles that make trauma claims without data with caution.</p>
+<h3 id="what-nobody-has-studied-yet">What nobody has studied yet</h3>
+<p>These gaps are left blank rather than filled with guesses.</p>
+<ul>
+<li><strong>No research on sex for AuDHD adults, or on their partners.</strong></li>
+<li>No peer-reviewed study asks neurotypical partners directly about sex — starting it, being turned down, or scheduled sex.</li>
+<li>Nothing on burnout and libido, on sensing your own arousal (interoception), or on demand avoidance and desire.</li>
+<li>Few studies include autistic women, same-sex couples or people outside white, Western samples.</li>
+<li>No sex therapy exercise (such as Sensate Focus) has been adapted and tested for autistic or ADHD adults.</li>
+<li>No affirming resource covers the neurotypical partner's own sexual needs.</li>
+<li>No Canadian partner support group, and no Ontario practitioner listing autism, ADHD, couples and sex therapy together.</li>
+</ul>
+<h3 id="the-short-version">The short version</h3>
+<p>What helps most sits outside the bedroom, and it belongs to both of you. Couples have more sex when the load is shared and effort is visible. Satisfaction tracks feeling that your partner responds to you. Sensory adjustments make sex more comfortable but don't create desire. <span class="tag tag-inference">Inference<span class="tag-note">, built on the research above</span></span></p>
+<p>The AuDHD pulls — novelty and routine, seeking and avoiding sensation, masking, burnout — don't need fixing before intimacy can improve. They need to be <strong>named, planned around and agreed on together</strong>: new things inside a predictable frame, sensory input you can adjust, and enough safety that nobody has to mask.</p>
+<p class="callout closing"><strong>Order matters.</strong> Get support for whoever is running on empty. Rebalance the load. Then try one small, planned experiment at a time, and keep what works.</p>
+  </main>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <p>This guide is general information, not medical, psychological or sex-therapy advice. Listing a practitioner, group, book or podcast is not an endorsement. Fees, groups and availability change; confirm details directly.</p>
+    <p>Last checked December 2026.</p>
+  </div>
+</footer>
+<script>
+  // Collapse the contents list by default on small screens.
+  if (window.matchMedia("(max-width: 1079px)").matches) {
+    var d = document.querySelector("nav.toc details");
+    if (d) d.removeAttribute("open");
+  }
+</script>
+</body>
+</html>

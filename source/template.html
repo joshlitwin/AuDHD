@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}} — {{SUBTITLE}}</title>
+<meta name="description" content="A plain-language, evidence-labelled starter guide on sex and intimacy for couples where one partner is autistic and ADHD (AuDHD), with Ontario resources.">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root {
+    --bg: #faf7f2;
+    --surface: #ffffff;
+    --ink: #1e2124;
+    --muted: #555b61;
+    --line: #e3ddd3;
+    --accent: #0d5c57;
+    --accent-soft: #e3f0ee;
+    --link: #0b5f8a;
+    --callout: #fff6e5;
+    --callout-line: #e2b35a;
+    --research-bg: #e4f2e7; --research-fg: #1d5e2f;
+    --clinical-bg: #e0f0f0; --clinical-fg: #0e5754;
+    --lived-bg: #efe7f6;   --lived-fg: #5b3283;
+    --inference-bg: #fdecdf; --inference-fg: #8a3d0c;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16181a;
+      --surface: #1e2124;
+      --ink: #ece8e1;
+      --muted: #b3ada4;
+      --line: #34383c;
+      --accent: #6fc7bd;
+      --accent-soft: #1c302e;
+      --link: #8cc8ef;
+      --callout: #2b2618;
+      --callout-line: #b48a3c;
+      --research-bg: #1d3323; --research-fg: #9fdcae;
+      --clinical-bg: #173230; --clinical-fg: #93d8d2;
+      --lived-bg: #2c2238;   --lived-fg: #d2b8ee;
+      --inference-bg: #3a2717; --inference-fg: #f5bf95;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 1.0625rem/1.7 var(--sans);
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--link); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+
+  .skip {
+    position: absolute; left: 1rem; top: -4rem;
+    background: var(--ink); color: var(--bg); padding: 0.6rem 1rem; border-radius: 6px; z-index: 10;
+  }
+  .skip:focus { top: 1rem; }
+
+  header.hero {
+    border-bottom: 1px solid var(--line);
+    background: linear-gradient(180deg, var(--accent-soft), var(--bg));
+  }
+  .hero-inner { max-width: 72rem; margin: 0 auto; padding: 3.5rem 1.25rem 2.5rem; }
+  .eyebrow {
+    font: 600 0.8rem/1.2 var(--sans); letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--accent); margin: 0 0 0.9rem;
+  }
+  h1 {
+    font: 600 clamp(2rem, 5vw, 3.1rem)/1.12 var(--serif);
+    margin: 0 0 0.6rem; max-width: 22ch; letter-spacing: -0.01em;
+  }
+  .subtitle { font: 400 1.25rem/1.4 var(--serif); color: var(--muted); margin: 0 0 1.6rem; }
+  .jump { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 0; list-style: none; }
+  .jump a {
+    display: inline-block; padding: 0.45rem 0.9rem; border-radius: 999px;
+    background: var(--surface); border: 1px solid var(--line); color: var(--ink);
+    text-decoration: none; font-weight: 600; font-size: 0.95rem;
+  }
+  .jump a:hover { border-color: var(--accent); color: var(--accent); }
+  .meta { color: var(--muted); font-size: 0.9rem; margin-top: 1.4rem; }
+
+  .layout {
+    max-width: 72rem; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+    display: grid; grid-template-columns: minmax(0, 1fr); gap: 3rem;
+  }
+  @media (min-width: 1080px) {
+    .layout { grid-template-columns: 15rem minmax(0, 46rem); justify-content: center; }
+  }
+
+  nav.toc { font-size: 0.92rem; line-height: 1.45; }
+  nav.toc details { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 0.8rem 1rem; }
+  nav.toc summary { font-weight: 700; cursor: pointer; }
+  nav.toc ol { list-style: none; padding-left: 0; margin: 0.6rem 0 0; }
+  nav.toc ol ol { padding-left: 0.9rem; margin: 0.25rem 0 0.5rem; border-left: 2px solid var(--line); }
+  nav.toc li { margin: 0.3rem 0; }
+  nav.toc a { color: var(--ink); text-decoration: none; }
+  nav.toc a:hover { color: var(--accent); text-decoration: underline; }
+  nav.toc > details > ol > li > a { font-weight: 600; }
+  @media (min-width: 1080px) {
+    nav.toc { position: sticky; top: 1.5rem; align-self: start; max-height: calc(100vh - 3rem); overflow: auto; }
+    nav.toc details { background: transparent; border: 0; padding: 0; }
+  }
+
+  main { min-width: 0; }
+  main p, main li { max-width: 68ch; }
+  h2 {
+    font: 600 1.85rem/1.2 var(--serif); margin: 3.2rem 0 1rem; padding-top: 1rem;
+    border-top: 3px solid var(--accent); color: var(--ink); scroll-margin-top: 1rem;
+  }
+  h2[id^="part-"] {
+    border-top: 0; padding: 1rem 1.2rem; border-radius: 10px;
+    background: var(--accent); color: var(--bg); font-size: 1.6rem;
+  }
+  h3 { font: 600 1.45rem/1.25 var(--serif); margin: 2.4rem 0 0.75rem; scroll-margin-top: 1rem; }
+  h4 { font: 700 1.05rem/1.35 var(--sans); margin: 1.8rem 0 0.4rem; color: var(--accent); }
+  p { margin: 0 0 1rem; }
+
+  .lead { font: 400 1.25rem/1.55 var(--serif); }
+  .howto, .callout {
+    background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+    border-radius: 8px; padding: 1rem 1.2rem; max-width: none;
+  }
+  .callout { background: var(--callout); border-left-color: var(--callout-line); }
+
+  ol.steps { counter-reset: step; list-style: none; padding: 0; margin: 1.2rem 0 1.6rem; }
+  ol.steps > li {
+    counter-increment: step; position: relative; background: var(--surface);
+    border: 1px solid var(--line); border-radius: 10px; padding: 0.9rem 1rem 0.9rem 3.4rem; margin: 0 0 0.7rem;
+  }
+  ol.steps > li::before {
+    content: counter(step); position: absolute; left: 1rem; top: 0.9rem;
+    width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--accent); color: var(--bg);
+    font: 700 0.95rem/1.7rem var(--sans); text-align: center;
+  }
+
+  .tag {
+    display: inline-block; font: 600 0.72rem/1.3 var(--sans); letter-spacing: 0.02em;
+    padding: 0.12rem 0.5rem; border-radius: 999px; vertical-align: 0.1em; white-space: nowrap;
+  }
+  .tag-note { font-weight: 400; }
+  .tag-research { background: var(--research-bg); color: var(--research-fg); }
+  .tag-clinical { background: var(--clinical-bg); color: var(--clinical-fg); }
+  .tag-lived { background: var(--lived-bg); color: var(--lived-fg); }
+  .tag-inference { background: var(--inference-bg); color: var(--inference-fg); }
+
+  .table-wrap {
+    overflow-x: auto; margin: 1rem 0 1.6rem; border: 1px solid var(--line); border-radius: 10px;
+    background: var(--surface);
+  }
+  table { border-collapse: collapse; width: 100%; min-width: 36rem; font-size: 0.93rem; line-height: 1.5; }
+  th, td { text-align: left; vertical-align: top; padding: 0.7rem 0.85rem; border-bottom: 1px solid var(--line); }
+  th { font-weight: 700; background: var(--accent-soft); }
+  tr:last-child td { border-bottom: 0; }
+  td .tag { white-space: normal; }
+
+  footer {
+    border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem;
+  }
+  .footer-inner { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+
+  @media print {
+    nav.toc, .jump, .skip { display: none; }
+    body { background: #fff; color: #000; font-size: 11pt; }
+    .layout { display: block; }
+    a { color: #000; }
+    .table-wrap { overflow: visible; border: 0; }
+    table { min-width: 0; }
+    h2[id^="part-"] { background: none; color: #000; border-top: 3px solid #000; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the guide</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">For couples · Plain language · Evidence-labelled</p>
+    <h1>{{TITLE}}</h1>
+    <p class="subtitle">{{SUBTITLE}}</p>
+    <ul class="jump" aria-label="Jump to a part">
+      <li><a href="#start-here-together">Start here</a></li>
+      <li><a href="#part-1">For the AuDHD partner</a></li>
+      <li><a href="#part-2">For the neurotypical partner</a></li>
+      <li><a href="#part-3">For both of you</a></li>
+    </ul>
+    <p class="meta">Last checked {{UPDATED}}. Support listings focus on Ontario, Canada.</p>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="toc" aria-label="Contents">
+    <details open>
+      <summary>Contents</summary>
+      {{TOC}}
+    </details>
+  </nav>
+  <main id="content">
+{{BODY}}
+  </main>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <p>This guide is general information, not medical, psychological or sex-therapy advice. Listing a practitioner, group, book or podcast is not an endorsement. Fees, groups and availability change; confirm details directly.</p>
+    <p>Last checked {{UPDATED}}.</p>
+  </div>
+</footer>
+<script>
+  // Collapse the contents list by default on small screens.
+  if (window.matchMedia("(max-width: 1079px)").matches) {
+    var d = document.querySelector("nav.toc details");
+    if (d) d.removeAttribute("open");
+  }
+</script>
+</body>
+</html>
